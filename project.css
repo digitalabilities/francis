@@ -1,0 +1,176 @@
+        .grandfather{
+            display: flex;
+            justify-content: center;
+        }
+        .father{
+            display: flex;
+            justify-content:space-around;
+            align-items: center;
+            width: 800px;
+        }
+        .menu ul{
+            display: flex;
+            justify-content:space-around;
+            width: 200px;
+        }
+        .menu ul li{
+            list-style: none;
+            position: relative;
+        }
+        .menu ul li a{
+            text-decoration:none;
+            background-color: red;
+        }
+        .menu ul li ul{
+            position: absolute;
+            width: 200px;
+            height: 50px;
+            opacity: 0;
+            margin-right: 2000px;
+            transition: 0.8s;
+        }
+        .menu ul li ul li:hover{
+            opacity: 1;
+        }
+        .menu ul li ul li{
+            display: flex;
+            flex-direction: column;
+        }
+        .menu ul li ul li a{
+            margin-top: 200px; 
+        }
+
+        .grandfather2{
+            display: flex;
+            justify-content: center;
+        }
+        .father2{
+            display: flex;
+            justify-content: space-between;
+            width: 300px;
+        }
+        .image-container{
+            width: 150px;
+            height: 150px;
+        }
+        .image-container img{
+            width: 100%;
+            height: 100%;
+            object-fit: 100%;
+        }
+
+        .grandmother{
+            display: flex;                                       
+            justify-content: center;
+        }
+        .mother{
+            display: flex;
+            justify-content: space-around;
+            width: 600px;
+        }
+        .son1,.son2,.son3,.son4{
+            width: 100px;
+            height: 100px;
+
+        }
+
+        .son1 img,.son2 img,.son3 img,.son4 img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        @media screen and (min-width:250px) and (max-width:400px){
+        .grandfather{
+            display: flex;
+            justify-content: center;
+        }
+        .father{
+            display: flex;
+            justify-content:space-around;
+            width: 300px;
+        }
+        .menu ul{ 
+            display: flex;
+            justify-content:space-between;
+            align-items: center;
+            width: 200px;
+        }
+        .menu ul li{
+            list-style: none;
+            position: relative;
+        }
+        .menu ul li a{
+            text-decoration:none;
+            font-size: 10px;
+        }
+        .menu ul li ul{
+            position: absolute;
+            width: 200px;
+            height: 50px;
+            opacity: 0;
+            margin-right: 2000px;
+            transition: 0.8s;
+        }
+        .menu ul li ul li:hover{
+            opacity: 1;
+        }
+        .menu ul li ul li{
+            display: flex;
+            flex-direction: column;
+        }
+        .menu ul li ul li a{
+            margin-top: 200px; 
+        }
+
+        .grandfather2{
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        .father2{
+            display: flex;
+            justify-content: space-around;
+            width: 300px;
+        }
+        .image-container{
+            width: 150px;
+            height: 150px;
+        }
+        .image-container img{
+            width: 100%;
+            height: 100%;
+            object-fit: 100%;
+        }
+
+        .grandmother{
+            display: flex;
+            justify-content: center;
+        }
+        .mother{
+            display: flex;
+            justify-content: space-around;
+            width: 220px;
+        }
+        .son1,.son2,.son3,.son4{
+            width: 50px;
+            height: 50px;
+
+        }
+
+        .son1 img,.son2 img,.son3 img,.son4 img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        } 
+        .grandmother .mother .son1 img{
+            width:70px
+        }
+        .button button{
+            width:70px;
+            font-size: 10px;
+        }
+        .grandfather2 .father2 .image-container .secondchild h1{
+            width: 100px;
+        }
+        
+        }
